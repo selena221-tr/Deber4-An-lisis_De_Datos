@@ -1,0 +1,24 @@
+Tiempo total: 3.00 segundos
+Palabras analizadas: 32,228
+
+Top 20 palabras (> 5 caracteres):
+1. helsing - 300
+2. before - 275
+3. seemed - 243
+4. though - 216
+5. through - 212
+6. should - 196
+7. jonathan - 187
+8. looked - 184
+9. friend - 182
+10. things - 171
+11. little - 168
+12. professor - 155
+13. thought - 145
+14. something - 139
+15. without - 132
+16. myself - 132
+17. arthur - 131
+18. himself - 122
+19. harker - 113
+20. coming - 112
